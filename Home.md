@@ -2,7 +2,7 @@
 
 ### Table of Contents
 
-[Placeholder 1] \
+How different approaches affect machine learning \
 [Placeholder 2] \
 [Placeholder 3] \
 [Placeholder 4]
