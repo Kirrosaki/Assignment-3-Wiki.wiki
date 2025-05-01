@@ -1,6 +1,4 @@
-# Home Page
-
-### Table of Contents
+# Table of Contents
 
 [[How different approaches affect machine learning]] \
 [[Different AI Models]] \
