@@ -2,5 +2,5 @@
 
 [[How different approaches affect machine learning]] \
 [[Different AI Models]] \
-[Placeholder 3] \
+[[How did AI get started (TBD)]] \
 [Placeholder 4]
