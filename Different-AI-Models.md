@@ -8,4 +8,6 @@ RNNs are also an extension of ANNs as a means to solve problems where sequential
 
 NLPs are models specifically designed to process natural language. This classification is too broad to make a statement about the general structure as many are hybrids of differing models and incorporate design paradigms from others. But, the famous ones (as of 04/30/2025) are using **Transformers**, specifically Generative Pre-trained Transformers (GPT). The general idea behind them stems from the vectorization of words, doing matrix operations, and outputting a stream of tokens themselves.
 
+[[Home]]
+
 \- William Phomphakdee
