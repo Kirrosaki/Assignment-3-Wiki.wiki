@@ -2,4 +2,6 @@ Different approaches to machine learning can affect how well a model works and h
 
 Reinforcement learning is another approach where an AI learns by doing actions in an environment and getting rewards or penalties based on its choices. It’s kind of like teaching a robot to do something by letting it figure things out over time. This works great for tasks that involve making decisions step by step, like playing games or driving a car, but it needs a lot of data and time to train. It can also be unpredictable because the AI has to balance between trying new things and sticking with what works. Overall, the approach you choose depends on the problem you’re trying to solve and the data you have available.
 
+[[Home]]
+
 -Kirro Burrows
